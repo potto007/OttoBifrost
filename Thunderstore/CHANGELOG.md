@@ -2,6 +2,10 @@
 
 All notable changes to OttoBifrost.
 
+## 1.4.4
+
+- Rebuilt against Valheim 1.0.31. Every Harmony patch target still resolves in this build, and nothing else changed.
+
 ## 1.4.3
 
 - Rebuilt against Valheim 1.0.21. Every Harmony patch target still resolves in this build, and nothing else changed.
